@@ -57,7 +57,7 @@ function Stars({ count }) {
 
 export default function Testimonials() {
   return (
-    <section id="testimonials" className="py-24 bg-slate-50">
+    <section id="testimonials" className="py-24 bg-warm-100">
       <div className="max-w-site mx-auto px-5">
         {/* Header */}
         <div className="max-w-xl mb-14">
@@ -65,7 +65,7 @@ export default function Testimonials() {
           <h2 className="font-serif text-navy-900 mb-4" style={{ fontSize: 'clamp(1.75rem, 3.5vw, 2.5rem)', lineHeight: '1.3' }}>
             אנשים אמיתיים. תוצאות אמיתיות.
           </h2>
-          <p className="font-sans text-slate-600 leading-relaxed">
+          <p className="font-sans text-stone-600 leading-relaxed">
             כל תיק הוא סיפור אחר. כל אישור — חיים שהשתנו. הנה מה שאמרו לקוחות שעברנו איתם את הדרך.
           </p>
         </div>
@@ -75,8 +75,8 @@ export default function Testimonials() {
           {testimonials.map((t, i) => (
             <div key={i} className="card flex flex-col gap-4">
               <Quote size={24} className="text-navy-100" aria-hidden="true" />
-              <p className="font-sans text-slate-700 text-sm leading-relaxed flex-1">"{t.text}"</p>
-              <div className="border-t border-slate-100 pt-4 flex items-center justify-between">
+              <p className="font-sans text-stone-700 text-sm leading-relaxed flex-1">"{t.text}"</p>
+              <div className="border-t border-warm-200 pt-4 flex items-center justify-between">
                 <div>
                   <p className="font-serif text-navy-900 font-semibold text-sm">{t.name}</p>
                   <p className="font-sans text-xs text-slate-400 mt-0.5">{t.origin} · {t.service}</p>
@@ -88,7 +88,7 @@ export default function Testimonials() {
         </div>
 
         {/* Overall rating */}
-        <div className="mt-12 flex flex-col sm:flex-row items-center justify-center gap-4 p-6 bg-white border border-slate-200 rounded-xl max-w-md mx-auto">
+        <div className="mt-12 flex flex-col sm:flex-row items-center justify-center gap-4 p-6 bg-white border border-warm-200 rounded-xl max-w-md mx-auto">
           <div className="text-center">
             <p className="font-serif text-4xl font-semibold text-navy-900">5.0</p>
             <Stars count={5} />

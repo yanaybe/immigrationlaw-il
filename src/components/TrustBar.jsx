@@ -48,13 +48,13 @@ function CountUp({ target, suffix, isYear }) {
 
 export default function TrustBar() {
   return (
-    <section className="bg-white border-b border-slate-100 py-14">
+    <section className="bg-warm-50 border-b border-warm-200 py-14">
       <div className="max-w-site mx-auto px-5">
         <div className="grid grid-cols-2 md:grid-cols-4 gap-8 md:gap-4">
           {stats.map((s, i) => (
             <div key={i} className="flex flex-col items-center text-center gap-1.5">
               <CountUp target={s.value} suffix={s.suffix} isYear={s.isYear} />
-              <p className="font-sans text-sm text-slate-500 tracking-wide">{s.label}</p>
+              <p className="font-sans text-sm text-stone-500 tracking-wide">{s.label}</p>
             </div>
           ))}
         </div>

@@ -5,15 +5,23 @@
 @layer base {
   html {
     scroll-behavior: smooth;
+    font-size: 16px;
   }
 
   body {
-    @apply font-sans text-slate-800 bg-white antialiased;
+    /* Warm off-white background, not stark white */
+    background-color: #FAF8F5;
+    color: #1C1916;
+    font-family: 'Assistant', system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
     margin: 0;
+    line-height: 1.65;
   }
 
   h1, h2, h3, h4 {
-    @apply font-serif;
+    font-family: 'Noto Serif Hebrew', Georgia, serif;
+    color: #0F1A28;
+    line-height: 1.25;
   }
 
   #root {
@@ -26,16 +34,18 @@
   }
 
   :focus-visible {
-    outline: 2px solid #1E3A8A;
+    outline: 2px solid #172538;
     outline-offset: 2px;
   }
 }
 
 @layer components {
+  /* Deep charcoal-navy primary button */
   .btn-primary {
     @apply inline-flex items-center justify-center gap-2 px-6 py-3.5 bg-navy-800 text-white font-sans font-bold text-sm tracking-wide rounded transition-all duration-200 hover:bg-navy-900 active:scale-95 cursor-pointer whitespace-nowrap;
   }
 
+  /* Antique gold CTA */
   .btn-gold {
     @apply inline-flex items-center justify-center gap-2 px-6 py-3.5 bg-gold-600 text-white font-sans font-bold text-sm tracking-wide rounded transition-all duration-200 hover:bg-gold-700 active:scale-95 cursor-pointer whitespace-nowrap;
   }
@@ -48,16 +58,23 @@
     @apply inline-flex items-center justify-center gap-2 px-6 py-3.5 border-2 border-white text-white font-sans font-bold text-sm tracking-wide rounded transition-all duration-200 hover:bg-white hover:text-navy-800 active:scale-95 cursor-pointer whitespace-nowrap;
   }
 
+  /* Antique-gold section label */
   .section-label {
     @apply inline-block text-gold-600 font-sans text-xs font-bold tracking-widest uppercase mb-3;
   }
 
+  /* Cards on warm white, warm border */
   .card {
-    @apply bg-white border border-slate-200 rounded-xl p-6 transition-all duration-200;
+    background: #FFFFFF;
+    border: 1px solid #E2DDD5;
+    border-radius: 12px;
+    padding: 1.5rem;
+    transition: box-shadow 0.2s ease, transform 0.2s ease, border-color 0.2s ease;
   }
   .card:hover {
-    @apply shadow-lg -translate-y-0.5;
-    border-color: #bfcbeb;
+    box-shadow: 0 8px 24px rgba(15, 26, 40, 0.08);
+    transform: translateY(-2px);
+    border-color: #C5BAB0;
   }
 }
 
@@ -71,13 +88,8 @@
   to   { opacity: 1; }
 }
 
-.animate-fade-up {
-  animation: fadeUp 0.6s ease-out both;
-}
-
-.animate-fade-in {
-  animation: fadeIn 0.5s ease-out both;
-}
+.animate-fade-up  { animation: fadeUp 0.6s ease-out both; }
+.animate-fade-in  { animation: fadeIn 0.5s ease-out both; }
 
 .delay-100 { animation-delay: 100ms; }
 .delay-200 { animation-delay: 200ms; }

@@ -53,7 +53,7 @@ export default function Contact() {
   };
 
   return (
-    <section id="contact" className="py-24 bg-slate-50">
+    <section id="contact" className="py-24 bg-warm-100">
       <div className="max-w-site mx-auto px-5">
         <div className="grid lg:grid-cols-[5fr_7fr] gap-12 items-start">
           {/* Left panel */}
@@ -62,7 +62,7 @@ export default function Contact() {
             <h2 className="font-serif text-navy-900 mb-4" style={{ fontSize: 'clamp(1.75rem, 3.5vw, 2.5rem)', lineHeight: '1.3' }}>
               קבלו ייעוץ ראשוני חינם
             </h2>
-            <p className="font-sans text-slate-600 leading-relaxed mb-8">
+            <p className="font-sans text-stone-600 leading-relaxed mb-8">
               מלאו את הטופס ועורך הדין יחזור אליכם תוך 24 שעות. ללא עלות וללא התחייבות — רק תשובה ברורה ומקצועית.
             </p>
 
@@ -103,7 +103,7 @@ export default function Contact() {
             </a>
 
             {/* Office hours */}
-            <div className="mt-8 p-4 bg-white border border-slate-200 rounded-xl">
+            <div className="mt-8 p-4 bg-white border border-warm-200 rounded-xl">
               <p className="font-sans text-xs font-bold text-slate-500 uppercase tracking-widest mb-2">שעות פעילות</p>
               <p className="font-sans text-sm text-slate-700">ראשון – חמישי: 09:00 – 18:00</p>
               <p className="font-sans text-sm text-slate-700">שישי: 09:00 – 13:00</p>
@@ -112,14 +112,14 @@ export default function Contact() {
           </div>
 
           {/* Form */}
-          <div className="bg-white border border-slate-200 rounded-2xl p-8 shadow-sm">
+          <div className="bg-white border border-warm-200 rounded-2xl p-8 shadow-sm">
             {submitted ? (
               <div className="flex flex-col items-center justify-center text-center gap-4 py-12">
                 <div className="w-16 h-16 rounded-full bg-green-50 flex items-center justify-center">
                   <CheckCircle size={32} className="text-green-600" />
                 </div>
                 <h3 className="font-serif text-navy-900 text-2xl font-semibold">תודה!</h3>
-                <p className="font-sans text-slate-600 max-w-sm leading-relaxed">
+                <p className="font-sans text-stone-600 max-w-sm leading-relaxed">
                   פנייתכם התקבלה. עורך הדין יחזור אליכם תוך 24 שעות — לרוב הרבה יותר מוקדם.
                 </p>
                 <button
@@ -242,6 +242,6 @@ function Field({ label, required, error, children, className = '' }) {
 }
 
 const inputCls = (error) =>
-  `w-full px-3.5 py-3 rounded-lg border font-sans text-sm text-slate-800 bg-slate-50 placeholder:text-slate-400 transition-colors duration-150 outline-none focus:bg-white focus:border-navy-600 focus:ring-1 focus:ring-navy-600 text-right ${
+  `w-full px-3.5 py-3 rounded-lg border font-sans text-sm text-slate-800 bg-warm-50 placeholder:text-stone-400 transition-colors duration-150 outline-none focus:bg-white focus:border-navy-600 focus:ring-1 focus:ring-navy-600 text-right ${
     error ? 'border-red-400 bg-red-50' : 'border-slate-200'
   }`;

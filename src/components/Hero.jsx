@@ -22,7 +22,7 @@ export default function Hero() {
       <div
         className="absolute inset-0"
         style={{
-          background: 'linear-gradient(135deg, rgba(15,30,74,0.97) 0%, rgba(30,58,138,0.85) 60%, rgba(15,30,74,0.92) 100%)',
+          background: 'linear-gradient(135deg, rgba(9,15,24,0.97) 0%, rgba(23,37,56,0.88) 55%, rgba(9,15,24,0.95) 100%)',
         }}
         aria-hidden="true"
       />

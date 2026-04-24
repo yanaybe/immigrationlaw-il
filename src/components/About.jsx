@@ -17,7 +17,7 @@ const logos = [
 
 export default function About() {
   return (
-    <section id="about" className="py-24 bg-white">
+    <section id="about" className="py-24 bg-warm-50">
       <div className="max-w-site mx-auto px-5">
         <div className="grid lg:grid-cols-2 gap-16 items-center">
           {/* Image column */}
@@ -33,7 +33,7 @@ export default function About() {
               />
             </div>
             {/* Floating badge */}
-            <div className="absolute -bottom-4 -left-4 lg:-left-8 bg-white border border-slate-200 rounded-xl shadow-xl p-4 flex items-center gap-3 max-w-[230px]">
+            <div className="absolute -bottom-4 -left-4 lg:-left-8 bg-white border border-warm-200 rounded-xl shadow-xl p-4 flex items-center gap-3 max-w-[230px]">
               <div className="w-10 h-10 rounded-full bg-gold-600/10 flex items-center justify-center shrink-0">
                 <Award size={20} className="text-gold-600" />
               </div>
@@ -52,10 +52,10 @@ export default function About() {
             <h2 className="font-serif text-navy-900 mb-5" style={{ fontSize: 'clamp(1.75rem, 3.5vw, 2.5rem)', lineHeight: '1.3' }}>
               מעל 20 שנה של מומחיות בדיני הגירה ומשרד הפנים
             </h2>
-            <p className="font-sans text-slate-600 leading-relaxed mb-5">
+            <p className="font-sans text-stone-600 leading-relaxed mb-5">
               עו"ד דור פנק הוא אחד המומחים הבולטים בישראל בתחום דיני ההגירה וייצוג מול משרד הפנים. מאז 2004, המשרד מלווה אלפי לקוחות — יחידים, זוגות ומשפחות — בתהליך ההסדרה של מעמדם בישראל.
             </p>
-            <p className="font-sans text-slate-600 leading-relaxed mb-8">
+            <p className="font-sans text-stone-600 leading-relaxed mb-8">
               כיו"ר משותף של ועדת ההגירה ומעמד תושבים זרים בלשכת עורכי הדין מחוז מרכז, עו"ד פנק פועל גם לעיצוב המדיניות בתחום — ומביא ידע מעמיק ועדכני לכל תיק ותיק. כל לקוח מקבל ייצוג אישי ואסטרטגיה משפטית מותאמת.
             </p>
 
@@ -70,11 +70,11 @@ export default function About() {
             </ul>
 
             {/* Logos */}
-            <div className="border-t border-slate-100 pt-6">
+            <div className="border-t border-warm-200 pt-6">
               <p className="font-sans text-xs text-slate-400 uppercase tracking-widest mb-4">חברות והסמכות</p>
               <div className="flex flex-wrap gap-3">
                 {logos.map(l => (
-                  <div key={l.name} className="flex items-center gap-2 px-3 py-1.5 border border-slate-200 rounded-lg bg-slate-50">
+                  <div key={l.name} className="flex items-center gap-2 px-3 py-1.5 border border-slate-200 rounded-lg bg-warm-100">
                     <Scale size={13} className="text-navy-600" />
                     <span className="font-sans text-xs font-bold text-navy-800 tracking-wide">{l.abbr}</span>
                   </div>

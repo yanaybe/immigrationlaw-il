@@ -66,7 +66,7 @@ function FAQItem({ item }) {
 
 export default function FAQ() {
   return (
-    <section id="faq" className="py-24 bg-white">
+    <section id="faq" className="py-24 bg-warm-50">
       <div className="max-w-site mx-auto px-5">
         <div className="grid lg:grid-cols-[1fr_2fr] gap-16 items-start">
           {/* Left */}
@@ -75,7 +75,7 @@ export default function FAQ() {
             <h2 className="font-serif text-navy-900 mb-4" style={{ fontSize: 'clamp(1.75rem, 3.5vw, 2.5rem)', lineHeight: '1.3' }}>
               תשובות לשאלות הנפוצות
             </h2>
-            <p className="font-sans text-slate-600 leading-relaxed mb-6">
+            <p className="font-sans text-stone-600 leading-relaxed mb-6">
               דיני ההגירה מורכבים וכל מקרה שונה. אלו השאלות שאנו שומעים הכי הרבה.
             </p>
             <a href="#contact" className="btn-primary">

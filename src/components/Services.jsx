@@ -49,7 +49,7 @@ const services = [
 
 export default function Services() {
   return (
-    <section id="services" className="py-24 bg-slate-50">
+    <section id="services" className="py-24 bg-warm-100">
       <div className="max-w-site mx-auto px-5">
         {/* Header */}
         <div className="max-w-xl mb-14">
@@ -57,7 +57,7 @@ export default function Services() {
           <h2 className="font-serif text-navy-900 mb-4" style={{ fontSize: 'clamp(1.75rem, 3.5vw, 2.5rem)', lineHeight: '1.3' }}>
             ייצוג משפטי מלא בכל ענייני ההגירה לישראל
           </h2>
-          <p className="font-sans text-slate-600 leading-relaxed">
+          <p className="font-sans text-stone-600 leading-relaxed">
             ממועד הפנייה הראשונה ועד קבלת המעמד הסופי — אנו מטפלים בכל שלב עבורכם, מקצועית ואישית.
           </p>
         </div>
@@ -77,7 +77,7 @@ export default function Services() {
                   <Icon size={20} className="text-navy-800 group-hover:text-white transition-colors duration-200" />
                 </div>
                 <h3 className="font-serif text-navy-900 text-lg font-semibold leading-snug">{s.title}</h3>
-                <p className="font-sans text-slate-500 text-sm leading-relaxed flex-1">{s.desc}</p>
+                <p className="font-sans text-stone-500 text-sm leading-relaxed flex-1">{s.desc}</p>
               </div>
             );
           })}
@@ -85,7 +85,7 @@ export default function Services() {
 
         {/* CTA */}
         <div className="mt-12 text-center">
-          <p className="font-sans text-slate-600 mb-4">לא בטוחים איזה שירות מתאים לכם?</p>
+          <p className="font-sans text-stone-600 mb-4">לא בטוחים איזה שירות מתאים לכם?</p>
           <a href="#contact" className="btn-primary">
             לבדיקת הזכאות שלכם — חינם
           </a>
