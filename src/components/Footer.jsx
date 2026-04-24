@@ -44,11 +44,13 @@ export default function Footer() {
       <div className="max-w-site mx-auto px-5 py-14 grid sm:grid-cols-2 lg:grid-cols-4 gap-10">
         {/* Brand */}
         <div className="lg:col-span-1">
-          <div className="flex items-center gap-2.5 mb-4">
-            <div className="w-8 h-8 bg-gold-600 rounded flex items-center justify-center shrink-0">
-              <span className="font-serif text-white text-xs font-bold">דפ</span>
-            </div>
-            <p className="font-serif text-white font-semibold text-sm">דור פנק – משרד עורכי דין</p>
+          <div className="mb-4">
+            <img
+              src="/logo_site.png"
+              alt="דור פנק משרד עורכי דין"
+              className="h-10 w-auto object-contain"
+              style={{ maxWidth: '180px' }}
+            />
           </div>
           <p className="font-sans text-blue-300 text-sm leading-relaxed mb-5">
             משרד עורכי הדין של עו"ד דור פנק מתמחה בדיני הגירה, אזרחות ומשרד הפנים מאז 2004. ייצוג בכל הארץ.

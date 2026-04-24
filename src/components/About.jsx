@@ -22,11 +22,11 @@ export default function About() {
         <div className="grid lg:grid-cols-2 gap-16 items-center">
           {/* Image column */}
           <div className="relative order-last lg:order-first">
-            <div className="rounded-2xl overflow-hidden aspect-[4/5] max-w-md mx-auto lg:mx-0 bg-navy-50">
+            <div className="rounded-2xl overflow-hidden aspect-[4/5] max-w-md mx-auto lg:mx-0" style={{ background: '#0a0a0a' }}>
               <img
-                src="https://images.unsplash.com/photo-1556157382-97eda2d62296?w=800&q=80&auto=format"
+                src="/dor-panek.jpg"
                 alt="עו&quot;ד דור פנק, מומחה בדיני הגירה"
-                className="w-full h-full object-cover object-top"
+                className="w-full h-full object-cover object-center"
                 loading="lazy"
                 width="480"
                 height="600"
