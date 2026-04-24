@@ -1,23 +1,23 @@
 const steps = [
   {
     number: '01',
-    title: 'Free Consultation',
-    desc: 'Schedule a 30-minute call or meeting with our attorneys. We assess your situation, explain your legal options, and give you a clear picture of what to expect — with no obligation.',
+    title: 'ייעוץ ראשוני חינם',
+    desc: 'שיחה עם עו"ד דור פנק לבדיקת המצב שלכם, ניתוח האפשרויות המשפטיות, והצגת תמונה ברורה של הצפי — ללא עלות וללא התחייבות.',
   },
   {
     number: '02',
-    title: 'Case Strategy & Documents',
-    desc: 'We build a personalized legal roadmap. Our team provides a complete checklist of required documents, guides you through gathering them, and reviews everything before submission.',
+    title: 'אסטרטגיה ואיסוף מסמכים',
+    desc: 'בניית תכנית פעולה מותאמת אישית. אנו מעניקים רשימת מסמכים מדויקת, מסייעים באיסוף ובאימות, ובודקים הכל לפני הגשה.',
   },
   {
     number: '03',
-    title: 'Application & Representation',
-    desc: 'We prepare, file, and manage all submissions on your behalf. We communicate directly with the Ministry of Interior and other authorities, removing bureaucratic friction entirely.',
+    title: 'הגשה וייצוג',
+    desc: 'אנו מגישים את הבקשה, מנהלים את כל ההתכתבות מול משרד הפנים, ומייצגים אתכם בדיונים — בכל הלשכות ובכל הארץ.',
   },
   {
     number: '04',
-    title: 'Approval & Settlement',
-    desc: 'Once approved, we guide you through the final steps — ID registration, first residency card, health insurance enrollment, and any follow-up legal requirements.',
+    title: 'אישור והשלמת התהליך',
+    desc: 'לאחר קבלת האישור, אנו מלווים אתכם בשלבים האחרונים — רישום, קבלת תעודות, וכל מה שצריך עד להשלמת המעמד.',
   },
 ];
 
@@ -28,13 +28,13 @@ export default function Process() {
         {/* Header */}
         <div className="max-w-xl mb-16 text-center mx-auto">
           <span className="inline-block text-gold-500 font-sans text-xs font-bold tracking-widest uppercase mb-3">
-            How It Works
+            איך עובד התהליך
           </span>
-          <h2 className="font-serif text-white mb-4" style={{ fontSize: 'clamp(1.75rem, 3.5vw, 2.5rem)', lineHeight: '1.2' }}>
-            From First Call to Final Approval
+          <h2 className="font-serif text-white mb-4" style={{ fontSize: 'clamp(1.75rem, 3.5vw, 2.5rem)', lineHeight: '1.3' }}>
+            מהפנייה הראשונה עד לאישור הסופי
           </h2>
           <p className="font-sans text-blue-200 leading-relaxed">
-            We've refined our process over 20 years to be efficient, transparent, and stress-free for our clients.
+            תהליך מובנה, שקוף ומנוסה — כך אנו עובדים כבר למעלה מ-20 שנה.
           </p>
         </div>
 
@@ -42,14 +42,12 @@ export default function Process() {
         <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
           {steps.map((step, i) => (
             <div key={i} className="relative flex flex-col gap-4 p-6 rounded-xl border border-white/10 bg-white/5 hover:bg-white/8 hover:border-gold-500/40 transition-all duration-200">
-              {/* Number */}
               <div className="font-serif text-5xl font-semibold text-white/10 leading-none select-none">
                 {step.number}
               </div>
-              {/* Connector line (desktop only) */}
               {i < steps.length - 1 && (
                 <div
-                  className="hidden lg:block absolute top-10 -right-3 w-6 h-px bg-gold-600/40"
+                  className="hidden lg:block absolute top-10 -left-3 w-6 h-px bg-gold-600/40"
                   aria-hidden="true"
                 />
               )}
@@ -62,10 +60,10 @@ export default function Process() {
         {/* Bottom CTA */}
         <div className="mt-14 text-center">
           <a href="#contact" className="btn-gold text-base px-8 py-4">
-            Start Your Case Today
+            התחילו את התיק שלכם היום
           </a>
           <p className="font-sans text-blue-300 text-sm mt-4">
-            No upfront fees. First consultation is always free.
+            הייעוץ הראשוני חינמי תמיד. ללא התחייבות.
           </p>
         </div>
       </div>

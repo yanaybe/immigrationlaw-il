@@ -22,8 +22,8 @@ export default {
         },
       },
       fontFamily: {
-        serif: ['"EB Garamond"', 'Georgia', 'serif'],
-        sans:  ['Lato', 'system-ui', 'sans-serif'],
+        serif: ['"Frank Ruhl Libre"', 'Georgia', 'serif'],
+        sans:  ['Heebo', 'system-ui', 'sans-serif'],
       },
       maxWidth: {
         site: '1200px',

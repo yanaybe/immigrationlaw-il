@@ -1,49 +1,49 @@
 import {
-  Star, Briefcase, GraduationCap, Users, Building2, Shield, Globe, FileText
+  Star, Briefcase, Users, Shield, Globe, FileText, Home, Scale
 } from 'lucide-react';
 
 const services = [
   {
     icon: Star,
-    title: "Aliyah & Law of Return",
-    desc: "Complete legal guidance for Jewish immigration to Israel — from eligibility assessment to final citizenship approval. We've helped thousands make a smooth, confident transition.",
-    tag: "Most Requested",
-  },
-  {
-    icon: Briefcase,
-    title: "Work Visas & Permits",
-    desc: "Employment visas for skilled workers, specialists, and executives. We negotiate with employers and government bodies to secure your right to work in Israel.",
-  },
-  {
-    icon: GraduationCap,
-    title: "Student Visas",
-    desc: "Study in Israel with full legal protection. We handle your student visa application and ensure compliance throughout your academic program.",
+    title: "עלייה לישראל",
+    desc: "ליווי מלא בתהליך העלייה על פי חוק השבות — מבדיקת זכאות ועד קבלת תעודת עולה ואזרחות ישראלית.",
+    tag: "הנדרש ביותר",
   },
   {
     icon: Users,
-    title: "Family Reunification",
-    desc: "Bring your loved ones to Israel. We manage spousal, parental, and dependent visa applications with care and precision.",
+    title: "בן/בת זוג זר/ה",
+    desc: "ייצוג וטיפול באשרות ורישיונות ישיבה לבני ובנות זוג זרים של אזרחים ישראלים, כולל הליך הדרגתי לקראת קבע.",
   },
   {
     icon: Globe,
-    title: "Citizenship by Descent",
-    desc: "Claim the citizenship you're entitled to. We trace lineage, gather documentation, and build an airtight case for citizenship by ancestry.",
+    title: "אזרחות ישראלית",
+    desc: "הגשת בקשות לאזרחות בדרך של התאזרחות, אזרחות על פי חוק השבות, ואזרחות לילדים וצאצאים.",
   },
   {
-    icon: Building2,
-    title: "Investor & Business Visas",
-    desc: "For entrepreneurs and investors looking to establish or expand a business in Israel. We structure your visa to match your business model.",
+    icon: Briefcase,
+    title: "אשרות עבודה",
+    desc: "טיפול בכל סוגי אשרות העבודה לעובדים זרים — מומחים, מטפלים, עובדי בניין, חקלאות ועוד.",
+  },
+  {
+    icon: Home,
+    title: "הסדרת מעמד ישיבה",
+    desc: "ייצוג והגשת בקשות לרישיונות ישיבה מסוגים שונים — זמניים, קבועים ומיוחדים — מול משרד הפנים.",
+  },
+  {
+    icon: Scale,
+    title: "ייצוג מול משרד הפנים",
+    desc: "ייצוג בכל לשכות משרד הפנים ברחבי הארץ — בדיונים, פגישות ובירוקרטיה. לא תתמודדו לבד.",
   },
   {
     icon: Shield,
-    title: "Permanent Residency",
-    desc: "Achieve long-term stability in Israel. Our team guides you through the permanent residency process, including renewal and upgrade paths.",
+    title: "עררים והשגות",
+    desc: "הגשת עררים על החלטות שליליות של משרד הפנים — סירוב אשרה, ביטול מעמד, צו גירוש ועוד.",
+    tag: "מקרים דחופים",
   },
   {
     icon: FileText,
-    title: "Appeals & Deportation Defense",
-    desc: "Facing a visa refusal or deportation order? We mount strong legal appeals and represent you before immigration authorities and courts.",
-    tag: "Urgent Cases",
+    title: "אזרחות מכוח ייחוס",
+    desc: "בדיקת זכאות ייחוס לאזרחות ישראלית דרך הורים או סבים. איסוף מסמכים, הוכחת קשר ועד הגשה.",
   },
 ];
 
@@ -53,12 +53,12 @@ export default function Services() {
       <div className="max-w-site mx-auto px-5">
         {/* Header */}
         <div className="max-w-xl mb-14">
-          <span className="section-label">What We Do</span>
-          <h2 className="font-serif text-navy-900 mb-4" style={{ fontSize: 'clamp(1.75rem, 3.5vw, 2.5rem)', lineHeight: '1.2' }}>
-            Full-Spectrum Israeli Immigration Legal Services
+          <span className="section-label">תחומי התמחות</span>
+          <h2 className="font-serif text-navy-900 mb-4" style={{ fontSize: 'clamp(1.75rem, 3.5vw, 2.5rem)', lineHeight: '1.3' }}>
+            ייצוג משפטי מלא בכל ענייני ההגירה לישראל
           </h2>
           <p className="font-sans text-slate-600 leading-relaxed">
-            From your first application to your final approval — we provide expert legal representation at every stage of the immigration process.
+            ממועד הפנייה הראשונה ועד קבלת המעמד הסופי — אנו מטפלים בכל שלב עבורכם, מקצועית ואישית.
           </p>
         </div>
 
@@ -69,7 +69,7 @@ export default function Services() {
             return (
               <div key={i} className="card relative flex flex-col gap-4 group cursor-default">
                 {s.tag && (
-                  <span className="absolute top-4 right-4 text-[10px] font-bold font-sans tracking-widest uppercase px-2 py-0.5 rounded bg-gold-600/10 text-gold-700 border border-gold-500/30">
+                  <span className="absolute top-4 left-4 text-[10px] font-bold font-sans tracking-widest uppercase px-2 py-0.5 rounded bg-gold-600/10 text-gold-700 border border-gold-500/30">
                     {s.tag}
                   </span>
                 )}
@@ -85,9 +85,9 @@ export default function Services() {
 
         {/* CTA */}
         <div className="mt-12 text-center">
-          <p className="font-sans text-slate-600 mb-4">Not sure which service applies to you?</p>
+          <p className="font-sans text-slate-600 mb-4">לא בטוחים איזה שירות מתאים לכם?</p>
           <a href="#contact" className="btn-primary">
-            Book a Free Case Evaluation
+            לבדיקת הזכאות שלכם — חינם
           </a>
         </div>
       </div>

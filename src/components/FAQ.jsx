@@ -3,36 +3,36 @@ import { ChevronDown } from 'lucide-react';
 
 const faqs = [
   {
-    q: "How long does the Aliyah process take?",
-    a: "Aliyah timelines vary by country of origin and documentation completeness. On average, the process takes 3-9 months from initial application to approval. With all documents prepared correctly, we have helped clients complete it in as little as 10 weeks.",
+    q: "כמה זמן לוקח תהליך העלייה לישראל?",
+    a: "תהליך העלייה תלוי במדינת המוצא ובשלמות המסמכים. בממוצע, התהליך אורך בין 3 ל-9 חודשים. עם מסמכים מוכנים כהלכה, הצלחנו לסיים תהליכים תוך 10 שבועות.",
   },
   {
-    q: "Can I apply for Israeli citizenship if I am not Jewish?",
-    a: "Yes, in certain cases. Options include citizenship through naturalization (after 3+ years of permanent residency), marriage to an Israeli citizen, or citizenship by descent. We assess eligibility during the free consultation.",
+    q: "האם בן/בת הזוג הזר/ה שלי יכול לקבל מעמד בישראל?",
+    a: "כן. בני ובנות זוג של אזרחים ישראלים זכאים להגיש בקשה לרישיון ישיבה בדרך של הדרגה — מרישיון זמני לרישיון ארעי ועד לקבע. אנו מלווים את התהליך מתחילתו ועד סופו.",
   },
   {
-    q: "My visa was refused. Can you help with an appeal?",
-    a: "Absolutely. We specialize in immigration appeals and have a strong track record overturning Ministry of Interior decisions. The key is a well-structured legal argument filed within the appeal window — we act fast to protect your rights.",
+    q: "קיבלתי סירוב ממשרד הפנים — האם עדיין ניתן להגיש ערר?",
+    a: "בהחלט. אנו מתמחים בעררים על החלטות שליליות של משרד הפנים. הצלחנו להפוך סירובים רבים לאישורים — העיקר הוא לפעול מהר ולהגיש ערר מנומק ומבוסס.",
   },
   {
-    q: "Do I need to be in Israel to use your services?",
-    a: "No. We work with clients worldwide via phone, email, and video call. Many of our clients complete their entire case remotely until arrival in Israel.",
+    q: "האם אני יכול להסדיר את הבקשה מחוץ לישראל?",
+    a: "כן. אנו עובדים עם לקוחות ברחבי העולם דרך טלפון, דואר אלקטרוני ווידאו קול. רוב התיקים ניתנים לטיפול מרחוק עד לשלב ההגעה לישראל.",
   },
   {
-    q: "What documents do I need to start?",
-    a: "It depends on the visa type, but most applications require: valid passport, birth certificate, proof of Jewish lineage (for Aliyah), employment/financial documents, and police clearance. We provide a customized checklist after the consultation.",
+    q: "אילו מסמכים אני צריך כדי להתחיל?",
+    a: "הרשימה תלויה בסוג הבקשה, אך לרוב נדרשים: דרכון בתוקף, תעודת לידה, אסמכתאות לזכאות (מוצא יהודי לעלייה, קשר לאזרח ישראלי לאיחוד משפחות), תיעוד פלילי ועוד. לאחר הייעוץ נעניק לכם רשימה מדויקת.",
   },
   {
-    q: "How much does it cost?",
-    a: "Fees vary by case complexity and service type. We quote fixed fees after the initial consultation so you always know what to expect — no surprise invoices. Government filing fees are separate and charged at cost.",
+    q: "כמה עולה הטיפול?",
+    a: "שכר הטרחה תלוי בסוג התיק ומורכבותו. אנו מציגים הצעת מחיר ברורה לאחר הייעוץ הראשוני — אין הפתעות. אגרות ממשלתיות מחויבות בנפרד בעלות בפועל.",
   },
   {
-    q: "Can you help my whole family immigrate together?",
-    a: "Yes. We handle family immigration as a unit, coordinating timelines so everyone arrives together. This includes spouses, children, and in some cases dependent parents.",
+    q: "האם ניתן להגיש בקשה עבור כל המשפחה יחד?",
+    a: "כן. אנו מטפלים בהגירה משפחתית כיחידה אחת, ומתאמים לוחות זמנים כך שהמשפחה תגיע ותקבל מעמד יחד — כולל בני זוג, ילדים, ולעיתים הורים תלויים.",
   },
   {
-    q: "Is the first consultation really free?",
-    a: "Yes, always. The first 30-minute consultation is free, with no obligation. We use it to understand your situation and tell you honestly whether we can help and what the realistic outcome looks like.",
+    q: "מה ניתן להסדיר בייעוץ הראשוני?",
+    a: "בשיחה הראשונה (30 דקות, ללא עלות) אנו בוחנים את מצבכם, מסבירים את האפשרויות הקיימות, ומעריכים סיכויים ולוחות זמנים ריאליים. זהו הבסיס להחלטה מושכלת.",
   },
 ];
 
@@ -43,7 +43,7 @@ function FAQItem({ item }) {
     <div className="border-b border-slate-200 last:border-0">
       <button
         onClick={() => setOpen(o => !o)}
-        className="w-full text-left flex items-start justify-between gap-4 py-5 cursor-pointer group"
+        className="w-full text-right flex items-start justify-between gap-4 py-5 cursor-pointer group"
         aria-expanded={open}
       >
         <span className="font-serif text-navy-900 font-semibold text-base group-hover:text-navy-700 transition-colors">
@@ -71,15 +71,15 @@ export default function FAQ() {
         <div className="grid lg:grid-cols-[1fr_2fr] gap-16 items-start">
           {/* Left */}
           <div className="lg:sticky lg:top-28">
-            <span className="section-label">FAQ</span>
-            <h2 className="font-serif text-navy-900 mb-4" style={{ fontSize: 'clamp(1.75rem, 3.5vw, 2.5rem)', lineHeight: '1.2' }}>
-              Answers to Common Questions
+            <span className="section-label">שאלות נפוצות</span>
+            <h2 className="font-serif text-navy-900 mb-4" style={{ fontSize: 'clamp(1.75rem, 3.5vw, 2.5rem)', lineHeight: '1.3' }}>
+              תשובות לשאלות הנפוצות
             </h2>
             <p className="font-sans text-slate-600 leading-relaxed mb-6">
-              Immigration law is complex and every case is different. These are the questions we hear most often.
+              דיני ההגירה מורכבים וכל מקרה שונה. אלו השאלות שאנו שומעים הכי הרבה.
             </p>
             <a href="#contact" className="btn-primary">
-              Ask Your Question
+              שאלו אותנו ישירות
             </a>
           </div>
 
