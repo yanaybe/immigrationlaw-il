@@ -1,0 +1,93 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply font-sans text-slate-800 bg-white antialiased;
+    margin: 0;
+  }
+
+  h1, h2, h3, h4 {
+    @apply font-serif;
+  }
+
+  #root {
+    width: 100%;
+    min-height: 100vh;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  :focus-visible {
+    outline: 2px solid #1E3A8A;
+    outline-offset: 2px;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 px-6 py-3.5 bg-navy-800 text-white font-sans font-bold text-sm tracking-wide rounded transition-all duration-200 hover:bg-navy-900 active:scale-95 cursor-pointer whitespace-nowrap;
+  }
+
+  .btn-gold {
+    @apply inline-flex items-center justify-center gap-2 px-6 py-3.5 bg-gold-600 text-white font-sans font-bold text-sm tracking-wide rounded transition-all duration-200 hover:bg-gold-700 active:scale-95 cursor-pointer whitespace-nowrap;
+  }
+
+  .btn-outline {
+    @apply inline-flex items-center justify-center gap-2 px-6 py-3.5 border-2 border-navy-800 text-navy-800 font-sans font-bold text-sm tracking-wide rounded transition-all duration-200 hover:bg-navy-800 hover:text-white active:scale-95 cursor-pointer whitespace-nowrap;
+  }
+
+  .btn-outline-white {
+    @apply inline-flex items-center justify-center gap-2 px-6 py-3.5 border-2 border-white text-white font-sans font-bold text-sm tracking-wide rounded transition-all duration-200 hover:bg-white hover:text-navy-800 active:scale-95 cursor-pointer whitespace-nowrap;
+  }
+
+  .section-label {
+    @apply inline-block text-gold-600 font-sans text-xs font-bold tracking-widest uppercase mb-3;
+  }
+
+  .card {
+    @apply bg-white border border-slate-200 rounded-xl p-6 transition-all duration-200;
+  }
+  .card:hover {
+    @apply shadow-lg -translate-y-0.5;
+    border-color: #bfcbeb;
+  }
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+.animate-fade-up {
+  animation: fadeUp 0.6s ease-out both;
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.5s ease-out both;
+}
+
+.delay-100 { animation-delay: 100ms; }
+.delay-200 { animation-delay: 200ms; }
+.delay-300 { animation-delay: 300ms; }
+.delay-400 { animation-delay: 400ms; }
+.delay-500 { animation-delay: 500ms; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
